@@ -132,7 +132,7 @@
 <main>
 
   <p class="updated">
-    Last updated: November 29, 2026
+    Last updated: December 4, 2026
   </p>
 
   <section>
@@ -177,6 +177,11 @@
       </li>
 
       <li>
+        Age group selected by the user during
+        profile creation.
+      </li>
+
+      <li>
         Workout schedules, exercises and
         completed training sessions.
       </li>
@@ -191,8 +196,8 @@
       </li>
 
       <li>
-        Body weight measurements entered
-        voluntarily by the user.
+        Body weight and other profile measurements
+        entered voluntarily by the user.
       </li>
 
       <li>
@@ -204,17 +209,26 @@
         Application settings, language and
         selected visual theme.
       </li>
-
-      <li>
-        Purchase information associated with
-        optional premium content.
-      </li>
     </ul>
 
     <p>
       This information is used to provide and
       maintain fitness, training, progress tracking
       and game functionality.
+    </p>
+
+    <p>
+      The selected age group is stored locally
+      as part of the user's profile and is also
+      used to determine eligibility for advertising.
+    </p>
+
+    <p>
+      Users whose selected age group indicates
+      that they are under 18, or whose age group
+      is missing or unknown, are not eligible
+      for advertising requests initiated by
+      Fitness RPG's advertising services.
     </p>
   </section>
 
@@ -230,6 +244,7 @@
     <p>Locally stored information may include:</p>
 
     <ul>
+      <li>Selected age group and profile preferences.</li>
       <li>Daily step counts and historical step records.</li>
       <li>Workout history.</li>
       <li>Body weight measurements.</li>
@@ -400,13 +415,78 @@
       completed workout.
     </p>
 
+    <h3>Age-based advertising restrictions</h3>
+
+    <p>
+      Fitness RPG's advertising services are
+      designed to check the locally stored
+      age group before initiating advertising
+      consent requests, loading advertisements
+      or displaying advertisements.
+    </p>
+
+    <ul>
+      <li>
+        Users under 18 are not eligible for
+        advertisements requested by the application.
+      </li>
+
+      <li>
+        Users with missing, unknown or invalid
+        age information are treated restrictively
+        and are not eligible for advertising requests.
+      </li>
+
+      <li>
+        Users aged 18 or older may receive
+        advertisements, subject to applicable
+        privacy choices and advertising restrictions.
+      </li>
+    </ul>
+
+    <p>
+      The application uses restrictive advertising
+      treatment and a general-audience maximum
+      advertisement content rating.
+    </p>
+
+    <h3>Advertising identifiers and Android permissions</h3>
+
+    <p>
+      Fitness RPG's current Android release
+      configuration removes the following
+      advertising-related permissions:
+    </p>
+
+    <ul>
+      <li>com.google.android.gms.permission.AD_ID</li>
+      <li>android.permission.ACCESS_ADSERVICES_AD_ID</li>
+      <li>android.permission.ACCESS_ADSERVICES_ATTRIBUTION</li>
+      <li>android.permission.ACCESS_ADSERVICES_TOPICS</li>
+    </ul>
+
+    <p>
+      These measures are intended to limit access
+      to advertising identifiers and certain
+      Android advertising-related services.
+    </p>
+
+    <p>
+      Removing these permissions does not necessarily
+      prevent all technical data processing by
+      integrated third-party SDKs, particularly
+      across different Android versions.
+    </p>
+
+    <h3>Advertising-related information</h3>
+
     <p>
       Google and its advertising partners may
       process information including:
     </p>
 
     <ul>
-      <li>Device and advertising identifiers.</li>
+      <li>Available device or SDK identifiers.</li>
       <li>IP addresses.</li>
 
       <li>
@@ -422,14 +502,22 @@
     <p>
       This information may be processed for
       advertising delivery, measurement,
-      analytics, fraud prevention and, where
-      permitted, advertising personalization.
+      analytics, fraud prevention and other
+      permitted advertising-related purposes.
+    </p>
+
+    <p>
+      The current closed testing release uses
+      Google-provided test advertisement units.
+      Commercial advertisement units are not
+      enabled in this release.
     </p>
 
     <p>
       Advertising-related data processing is
       subject to applicable privacy laws,
-      user privacy choices and Google's policies.
+      user privacy choices, application
+      configuration and Google's policies.
     </p>
 
     <p>For additional information, please visit:</p>
@@ -466,12 +554,24 @@
     <h2>7. Advertising Consent and Privacy Choices</h2>
 
     <p>
-      Fitness RPG uses Google's User Messaging
+      Fitness RPG integrates Google's User Messaging
       Platform (UMP) to manage advertising-related
       privacy choices where required by applicable law.
     </p>
 
-    <p>Users may be presented with options to:</p>
+    <p>
+      Fitness RPG's advertising consent service
+      checks the selected age group before
+      initiating the advertising consent flow.
+    </p>
+
+    <p>
+      The application is designed not to initiate
+      this advertising consent flow for users
+      under 18 or users with unknown age information.
+    </p>
+
+    <p>Eligible adult users may be presented with options to:</p>
 
     <ul>
       <li>Provide consent.</li>
@@ -485,9 +585,9 @@
     </ul>
 
     <p>
-      Where available, users can access advertising
-      privacy options directly through the
-      application's Settings menu.
+      Where available, eligible users can access
+      advertising privacy options directly through
+      the application's Settings menu.
     </p>
 
     <p>
@@ -499,23 +599,45 @@
     <p>
       Depending on applicable regulations,
       advertising configurations and user privacy
-      choices, limited or non-personalized
-      advertisements may still be displayed.
+      choices, eligible adult users may still
+      receive limited or non-personalized advertisements.
+    </p>
+
+    <p>
+      Advertising eligibility does not determine
+      access to the core fitness and game features
+      of Fitness RPG.
     </p>
   </section>
 
   <section>
-    <h2>8. In-App Purchases</h2>
+    <h2>8. Purchases and Future Premium Content</h2>
 
     <p>
-      Fitness RPG supports or may offer optional
-      purchases for premium visual themes and
-      cosmetic content.
+      Fitness RPG may be distributed as a paid
+      application through Google Play.
     </p>
 
     <p>
-      When available, Android purchases are
-      processed through Google Play Billing.
+      Payments for downloading the application
+      through Google Play are processed by Google.
+    </p>
+
+    <p>
+      Future versions of Fitness RPG may offer
+      optional purchases for premium visual
+      themes and cosmetic content.
+    </p>
+
+    <p>
+      Optional premium theme purchases are not
+      enabled in the current closed testing release.
+    </p>
+
+    <p>
+      If introduced in future versions, Android
+      in-app purchases may be processed through
+      Google Play Billing.
     </p>
 
     <p>
@@ -525,10 +647,10 @@
     </p>
 
     <p>
-      Fitness RPG may use purchase and transaction
-      information to verify purchases, restore
-      eligible purchases and determine access to
-      purchased content.
+      Where purchase functionality becomes available,
+      Fitness RPG may use purchase information to
+      verify transactions, restore eligible purchases
+      and determine access to purchased content.
     </p>
 
     <p>
@@ -537,8 +659,8 @@
     </p>
 
     <p>
-      Premium visual themes are optional and do
-      not alter physical activity records.
+      Premium visual themes, if introduced,
+      will be optional cosmetic content.
     </p>
   </section>
 
@@ -565,15 +687,29 @@
       </li>
 
       <li>
-        Google Play Billing for optional purchases
-        and related transactions.
+        Google Play for application distribution,
+        purchases and store-related functionality.
+      </li>
+
+      <li>
+        Google Play Billing for optional purchases,
+        if enabled in future versions.
       </li>
     </ul>
 
     <p>
       Information processed by these services
       depends on application configuration,
-      enabled features and user privacy choices.
+      enabled features, Android version and
+      user privacy choices.
+    </p>
+
+    <p>
+      Fitness RPG applies age-based restrictions
+      to advertising requests initiated by its
+      advertising services. Integrated SDKs may
+      have their own technical data processing
+      behavior and privacy practices.
     </p>
 
     <p>
@@ -616,9 +752,18 @@
     <h3>Internet access</h3>
 
     <p>
-      Used for advertisements, consent management,
-      purchase-related functionality and supported
-      online services.
+      Used for supported advertisements,
+      consent management, Google Play
+      functionality and supported online services.
+    </p>
+
+    <h3>Advertising privacy restrictions</h3>
+
+    <p>
+      The current Android release configuration
+      removes the AD_ID permission and selected
+      Android AdServices permissions to limit
+      advertising-related data access.
     </p>
 
     <p>
@@ -657,9 +802,9 @@
     <p>
       Deleting application data may permanently
       remove locally stored workouts, step history,
-      XP, achievements and preferences unless a
-      separate backup or restoration mechanism
-      is available.
+      XP, achievements, profile information and
+      preferences unless a separate backup or
+      restoration mechanism is available.
     </p>
 
     <p>
@@ -730,6 +875,13 @@
     </p>
 
     <p>
+      Advertising-related safeguards include
+      age-based eligibility checks, restrictive
+      advertisement configurations and removal
+      of selected advertising-related permissions.
+    </p>
+
+    <p>
       However, no method of electronic storage
       or transmission can be guaranteed to be
       completely secure.
@@ -746,26 +898,101 @@
 
     <p>
       Fitness RPG combines fitness activities
-      with game-based motivation.
+      with game-based motivation and is intended
+      for a mixed audience, including children
+      aged 6 and older, teenagers and adults.
     </p>
 
     <p>
-      The application's intended audience and
-      age-related availability are determined by
-      the target audience and age ratings
-      declared in Google Play.
+      Fitness RPG aims to protect children's
+      privacy and to meet applicable child
+      privacy requirements, including the
+      Google Play Families Policy.
+    </p>
+
+    <h3>Age-based protection</h3>
+
+    <p>
+      The application uses the age group selected
+      during profile creation to determine
+      advertising eligibility.
     </p>
 
     <p>
-      Advertising and other third-party services
-      must be configured in accordance with
-      applicable age-related privacy requirements.
+      Fitness RPG's advertising services are
+      designed to:
+    </p>
+
+    <ul>
+      <li>
+        Block application-initiated advertising
+        requests for users under 18.
+      </li>
+
+      <li>
+        Block application-initiated advertising
+        requests for users whose age is unknown.
+      </li>
+
+      <li>
+        Check age eligibility before initiating
+        advertising consent requests.
+      </li>
+
+      <li>
+        Check age eligibility before loading
+        or displaying advertisements.
+      </li>
+
+      <li>
+        Apply restrictive advertisement content
+        and privacy configurations.
+      </li>
+
+      <li>
+        Provide access to core fitness and game
+        features independently of advertising
+        eligibility.
+      </li>
+    </ul>
+
+    <p>
+      Fitness RPG does not intentionally use
+      children's health or fitness information
+      for advertising targeting.
+    </p>
+
+    <p>
+      Third-party SDKs may have independent
+      technical data processing behavior.
+      The application applies safeguards
+      intended to restrict advertising-related
+      data access and processing.
+    </p>
+
+    <h3>Parents and legal guardians</h3>
+
+    <p>
+      Parents and legal guardians are encouraged
+      to supervise children's use of Fitness RPG
+      and ensure that exercises are appropriate
+      for their age, abilities and fitness level.
+    </p>
+
+    <p>
+      Parents and legal guardians may contact
+      Fitness RPG Support regarding children's
+      privacy, applicable consent requirements
+      or requests relating to personal information.
     </p>
 
     <p>
       If you believe that a child's personal
       information has been handled inappropriately,
-      please contact us.
+      please contact us:
+      <a href="mailto:duca.denis1212@gmail.com">
+        duca.denis1212@gmail.com
+      </a>
     </p>
   </section>
 
@@ -776,6 +1003,13 @@
       This Privacy Policy may be updated when
       Fitness RPG changes its features, permissions,
       data practices or third-party services.
+    </p>
+
+    <p>
+      Changes to advertising, premium purchases
+      or other data-related functionality will
+      be reflected in this Privacy Policy
+      as applicable.
     </p>
 
     <p>
