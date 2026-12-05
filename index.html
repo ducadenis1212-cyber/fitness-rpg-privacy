@@ -132,8 +132,12 @@
 <main>
 
   <p class="updated">
-    Last updated: December 4, 2026
+    Last updated: December 5, 2026
   </p>
+
+  <!-- ====================================================== -->
+  <!-- 1. INTRODUCTION                                        -->
+  <!-- ====================================================== -->
 
   <section>
     <h2>1. Introduction</h2>
@@ -161,6 +165,10 @@
       </a>
     </p>
   </section>
+
+  <!-- ====================================================== -->
+  <!-- 2. INFORMATION USED                                    -->
+  <!-- ====================================================== -->
 
   <section>
     <h2>2. Information Used by Fitness RPG</h2>
@@ -220,17 +228,34 @@
     <p>
       The selected age group is stored locally
       as part of the user's profile and is also
-      used to determine eligibility for advertising.
+      used to determine advertising eligibility
+      and applicable advertising safeguards.
     </p>
 
     <p>
       Users whose selected age group indicates
-      that they are under 18, or whose age group
-      is missing or unknown, are not eligible
-      for advertising requests initiated by
-      Fitness RPG's advertising services.
+      that they are under 18 may receive restricted,
+      non-personalized banner advertisements,
+      subject to applicable privacy requirements
+      and advertising availability.
+    </p>
+
+    <p>
+      Users aged 18 or older may receive
+      restricted interstitial advertisements
+      subject to applicable privacy choices.
+    </p>
+
+    <p>
+      Users whose age information is missing,
+      invalid or unknown are not eligible for
+      advertising requests initiated by Fitness RPG.
     </p>
   </section>
+
+  <!-- ====================================================== -->
+  <!-- 3. LOCAL DATA STORAGE                                  -->
+  <!-- ====================================================== -->
 
   <section>
     <h2>3. Local Data Storage</h2>
@@ -270,6 +295,10 @@
       copies of application information.
     </p>
   </section>
+
+  <!-- ====================================================== -->
+  <!-- 4. PHYSICAL ACTIVITY AND STEP TRACKING                 -->
+  <!-- ====================================================== -->
 
   <section>
     <h2>4. Physical Activity and Background Step Tracking</h2>
@@ -370,6 +399,10 @@
     </p>
   </section>
 
+  <!-- ====================================================== -->
+  <!-- 5. HEALTH AND FITNESS DATA                            -->
+  <!-- ====================================================== -->
+
   <section>
     <h2>5. Health and Fitness Data</h2>
 
@@ -387,6 +420,9 @@
     <p>
       Fitness RPG does not use health or fitness
       information to personalize advertisements.
+    </p>
+
+    <p>
       Step counts, body weight measurements and
       workout records are not intended to be
       shared with advertising providers.
@@ -401,6 +437,10 @@
     </p>
   </section>
 
+  <!-- ====================================================== -->
+  <!-- 6. ADVERTISING AND GOOGLE ADMOB                        -->
+  <!-- ====================================================== -->
+
   <section>
     <h2>6. Advertising and Google AdMob</h2>
 
@@ -410,9 +450,20 @@
     </p>
 
     <p>
-      Advertisements may appear at natural
-      transition points, such as after a
-      completed workout.
+      Advertisements may appear automatically
+      at natural transition points, such as
+      after a completed workout.
+    </p>
+
+    <p>
+      Users are not required to press a dedicated
+      advertising button to receive advertisements.
+    </p>
+
+    <p>
+      Advertisement availability does not determine
+      access to completed workouts, earned XP,
+      achievements or core application features.
     </p>
 
     <h3>Age-based advertising restrictions</h3>
@@ -427,8 +478,14 @@
 
     <ul>
       <li>
-        Users under 18 are not eligible for
-        advertisements requested by the application.
+        Users under 18 may receive restricted,
+        non-personalized banner advertisements
+        on the workout completion screen.
+      </li>
+
+      <li>
+        Full-screen interstitial advertisements
+        are restricted to users aged 18 or older.
       </li>
 
       <li>
@@ -438,17 +495,79 @@
       </li>
 
       <li>
-        Users aged 18 or older may receive
-        advertisements, subject to applicable
-        privacy choices and advertising restrictions.
+        Advertisements are subject to applicable
+        privacy choices, advertising restrictions
+        and availability.
       </li>
     </ul>
+
+    <h3>Advertising safeguards</h3>
 
     <p>
       The application uses restrictive advertising
       treatment and a general-audience maximum
-      advertisement content rating.
+      advertisement content rating (G).
     </p>
+
+    <p>
+      For users under 18, the application requests
+      non-personalized banner advertisements
+      and applies child-directed advertising
+      treatment through the advertising SDK.
+    </p>
+
+    <p>
+      The current implementation also applies
+      restrictive advertising treatment to
+      adult users.
+    </p>
+
+    <p>
+      Advertising category controls are configured
+      to restrict sensitive and inappropriate
+      advertising content.
+    </p>
+
+    <p>
+      Restricted categories include, among others,
+      sexual references, dating, gambling,
+      social casino games, alcohol and
+      get-rich-quick advertising.
+    </p>
+
+    <p>
+      These safeguards are intended to reduce
+      the likelihood of inappropriate advertising.
+      Advertising content is supplied by
+      third-party advertising services.
+    </p>
+
+    <h3>Advertising placement</h3>
+
+    <ul>
+      <li>
+        Banner advertisements for eligible users
+        under 18 are designed to appear automatically
+        on the completed workout screen.
+      </li>
+
+      <li>
+        Eligible adult users may receive an
+        interstitial advertisement after
+        completing a workout.
+      </li>
+
+      <li>
+        Advertisements are not intended to
+        interrupt active exercises.
+      </li>
+
+      <li>
+        If an advertisement is unavailable
+        or cannot be loaded, core application
+        functionality remains available.
+      </li>
+    </ul>
 
     <h3>Advertising identifiers and Android permissions</h3>
 
@@ -472,7 +591,14 @@
     </p>
 
     <p>
-      Removing these permissions does not necessarily
+      The Android application configuration also
+      includes a setting intended to delay automatic
+      advertising measurement initialization.
+    </p>
+
+    <p>
+      Removing these permissions and delaying
+      measurement initialization do not necessarily
       prevent all technical data processing by
       integrated third-party SDKs, particularly
       across different Android versions.
@@ -482,7 +608,8 @@
 
     <p>
       Google and its advertising partners may
-      process information including:
+      process technical information, depending on
+      applicable restrictions, including:
     </p>
 
     <ul>
@@ -502,15 +629,36 @@
     <p>
       This information may be processed for
       advertising delivery, measurement,
-      analytics, fraud prevention and other
+      fraud prevention, security and other
       permitted advertising-related purposes.
     </p>
+
+    <p>
+      For children, advertising-related processing
+      must be limited in accordance with applicable
+      child privacy requirements and the restrictions
+      applied to advertising requests.
+    </p>
+
+    <p>
+      Non-personalized advertising does not
+      necessarily mean that no technical
+      information is processed.
+    </p>
+
+    <h3>Test advertisements</h3>
 
     <p>
       The current closed testing release uses
       Google-provided test advertisement units.
       Commercial advertisement units are not
       enabled in this release.
+    </p>
+
+    <p>
+      Future commercial advertising, if enabled,
+      will remain subject to applicable privacy
+      requirements and advertising safeguards.
     </p>
 
     <p>
@@ -550,6 +698,10 @@
     </ul>
   </section>
 
+  <!-- ====================================================== -->
+  <!-- 7. ADVERTISING CONSENT AND PRIVACY CHOICES             -->
+  <!-- ====================================================== -->
+
   <section>
     <h2>7. Advertising Consent and Privacy Choices</h2>
 
@@ -565,13 +717,34 @@
       initiating the advertising consent flow.
     </p>
 
+    <h3>Users under 18</h3>
+
     <p>
-      The application is designed not to initiate
-      this advertising consent flow for users
-      under 18 or users with unknown age information.
+      For users whose selected age group indicates
+      that they are under 18, the application
+      configures Google's consent request with
+      under-age-of-consent treatment.
     </p>
 
-    <p>Eligible adult users may be presented with options to:</p>
+    <p>
+      The application does not intentionally
+      present adult advertising consent forms
+      to users under 18.
+    </p>
+
+    <p>
+      Eligible users under 18 may receive
+      restricted, non-personalized banner
+      advertisements when advertising requests
+      are permitted by the applicable configuration.
+    </p>
+
+    <h3>Adult users</h3>
+
+    <p>
+      Eligible adult users may be presented
+      with options to:
+    </p>
 
     <ul>
       <li>Provide consent.</li>
@@ -585,9 +758,25 @@
     </ul>
 
     <p>
-      Where available, eligible users can access
-      advertising privacy options directly through
-      the application's Settings menu.
+      Where available, eligible adult users can
+      access advertising privacy options directly
+      through the application's Settings menu.
+    </p>
+
+    <h3>Unknown age and advertising restrictions</h3>
+
+    <p>
+      Users with missing, invalid or unknown
+      age information are not eligible for
+      advertising requests initiated by the
+      application.
+    </p>
+
+    <p>
+      The application is designed to restrict
+      advertising requests when the required
+      advertising eligibility or privacy
+      conditions are not satisfied.
     </p>
 
     <p>
@@ -599,8 +788,8 @@
     <p>
       Depending on applicable regulations,
       advertising configurations and user privacy
-      choices, eligible adult users may still
-      receive limited or non-personalized advertisements.
+      choices, eligible users may receive
+      restricted or non-personalized advertisements.
     </p>
 
     <p>
@@ -609,6 +798,10 @@
       of Fitness RPG.
     </p>
   </section>
+
+  <!-- ====================================================== -->
+  <!-- 8. PURCHASES AND FUTURE PREMIUM CONTENT                -->
+  <!-- ====================================================== -->
 
   <section>
     <h2>8. Purchases and Future Premium Content</h2>
@@ -664,6 +857,10 @@
     </p>
   </section>
 
+  <!-- ====================================================== -->
+  <!-- 9. DATA SHARING AND THIRD-PARTY SERVICES               -->
+  <!-- ====================================================== -->
+
   <section>
     <h2>9. Data Sharing and Third-Party Services</h2>
 
@@ -688,7 +885,8 @@
 
       <li>
         Google Play for application distribution,
-        purchases and store-related functionality.
+        purchases, reviews and store-related
+        functionality.
       </li>
 
       <li>
@@ -700,23 +898,49 @@
     <p>
       Information processed by these services
       depends on application configuration,
-      enabled features, Android version and
-      user privacy choices.
+      enabled features, Android version,
+      age-based restrictions and user privacy choices.
     </p>
 
     <p>
       Fitness RPG applies age-based restrictions
       to advertising requests initiated by its
-      advertising services. Integrated SDKs may
-      have their own technical data processing
-      behavior and privacy practices.
+      advertising services.
+    </p>
+
+    <p>
+      Integrated SDKs may have their own technical
+      data processing behavior and privacy practices.
     </p>
 
     <p>
       Fitness RPG does not sell health or fitness
       information or use it for advertising targeting.
     </p>
+
+    <h3>Google Play reviews</h3>
+
+    <p>
+      Fitness RPG may provide an option to
+      access Google Play review functionality.
+    </p>
+
+    <p>
+      Reviews submitted through Google Play
+      are handled by Google in accordance with
+      its own policies and account settings.
+    </p>
+
+    <p>
+      Submitting a review is optional and is
+      not required to access Fitness RPG's
+      core functionality.
+    </p>
   </section>
+
+  <!-- ====================================================== -->
+  <!-- 10. PERMISSIONS                                        -->
+  <!-- ====================================================== -->
 
   <section>
     <h2>10. Permissions</h2>
@@ -767,6 +991,13 @@
     </p>
 
     <p>
+      The application applies restrictive
+      advertising configurations and includes
+      a setting intended to delay automatic
+      advertising measurement initialization.
+    </p>
+
+    <p>
       Users can manage applicable permissions
       through Android settings.
     </p>
@@ -777,6 +1008,10 @@
       access to unrelated core application features.
     </p>
   </section>
+
+  <!-- ====================================================== -->
+  <!-- 11. DATA RETENTION AND DELETION                       -->
+  <!-- ====================================================== -->
 
   <section>
     <h2>11. Data Retention and Deletion</h2>
@@ -827,6 +1062,10 @@
     </p>
   </section>
 
+  <!-- ====================================================== -->
+  <!-- 12. PRIVACY RIGHTS AND USER CHOICES                    -->
+  <!-- ====================================================== -->
+
   <section>
     <h2>12. Privacy Rights and User Choices</h2>
 
@@ -865,6 +1104,10 @@
     </p>
   </section>
 
+  <!-- ====================================================== -->
+  <!-- 13. DATA SECURITY                                      -->
+  <!-- ====================================================== -->
+
   <section>
     <h2>13. Data Security</h2>
 
@@ -875,11 +1118,41 @@
     </p>
 
     <p>
-      Advertising-related safeguards include
-      age-based eligibility checks, restrictive
-      advertisement configurations and removal
-      of selected advertising-related permissions.
+      Advertising-related safeguards include:
     </p>
+
+    <ul>
+      <li>Age-based eligibility checks.</li>
+
+      <li>
+        Restricted advertising treatment.
+      </li>
+
+      <li>
+        General-audience maximum advertisement
+        content rating.
+      </li>
+
+      <li>
+        Non-personalized banner requests
+        for users under 18.
+      </li>
+
+      <li>
+        Restriction of interstitial advertisements
+        to eligible adult users.
+      </li>
+
+      <li>
+        Removal of selected advertising-related
+        Android permissions.
+      </li>
+
+      <li>
+        Configuration intended to delay automatic
+        advertising measurement initialization.
+      </li>
+    </ul>
 
     <p>
       However, no method of electronic storage
@@ -892,6 +1165,10 @@
       devices and any exported backup files.
     </p>
   </section>
+
+  <!-- ====================================================== -->
+  <!-- 14. CHILDREN'S PRIVACY                                 -->
+  <!-- ====================================================== -->
 
   <section>
     <h2>14. Children's Privacy</h2>
@@ -915,18 +1192,60 @@
     <p>
       The application uses the age group selected
       during profile creation to determine
-      advertising eligibility.
+      advertising eligibility and applicable
+      advertising safeguards.
     </p>
 
     <p>
-      Fitness RPG's advertising services are
-      designed to:
+      Fitness RPG applies a conservative
+      advertising configuration to users
+      whose selected age group indicates
+      that they are under 18.
+    </p>
+
+    <h3>Advertising for users under 18</h3>
+
+    <p>
+      Eligible users under 18 may receive
+      restricted, non-personalized banner
+      advertisements after completing a workout.
+    </p>
+
+    <p>
+      These banner advertisements are designed
+      to appear automatically without requiring
+      a dedicated advertising button.
+    </p>
+
+    <p>
+      Fitness RPG's advertising services
+      are designed to:
     </p>
 
     <ul>
       <li>
-        Block application-initiated advertising
-        requests for users under 18.
+        Request non-personalized banner
+        advertisements for eligible users
+        under 18.
+      </li>
+
+      <li>
+        Apply child-directed advertising treatment
+        through the advertising SDK.
+      </li>
+
+      <li>
+        Apply a general-audience maximum
+        advertisement content rating (G).
+      </li>
+
+      <li>
+        Restrict sensitive advertising categories.
+      </li>
+
+      <li>
+        Prevent full-screen interstitial
+        advertisements for users under 18.
       </li>
 
       <li>
@@ -945,14 +1264,14 @@
       </li>
 
       <li>
-        Apply restrictive advertisement content
-        and privacy configurations.
+        Avoid presenting adult advertising
+        consent forms to users under 18.
       </li>
 
       <li>
-        Provide access to core fitness and game
-        features independently of advertising
-        eligibility.
+        Provide access to core fitness and
+        game features independently of
+        advertising eligibility.
       </li>
     </ul>
 
@@ -963,11 +1282,42 @@
     </p>
 
     <p>
+      Fitness RPG does not intentionally send
+      children's workout records, body weight
+      measurements or step history to advertising
+      providers for advertising personalization.
+    </p>
+
+    <h3>Children's advertising data</h3>
+
+    <p>
+      Non-personalized advertisements may still
+      require limited technical information
+      for advertisement delivery, security,
+      fraud prevention and other permitted purposes.
+    </p>
+
+    <p>
       Third-party SDKs may have independent
       technical data processing behavior.
+    </p>
+
+    <p>
       The application applies safeguards
       intended to restrict advertising-related
       data access and processing.
+    </p>
+
+    <p>
+      Commercial advertising for children must
+      use advertising services and SDK versions
+      that satisfy applicable Google Play Families
+      requirements and other relevant privacy rules.
+    </p>
+
+    <p>
+      The current closed testing release uses
+      Google-provided test advertisement units.
     </p>
 
     <h3>Parents and legal guardians</h3>
@@ -987,6 +1337,12 @@
     </p>
 
     <p>
+      Where parental or guardian consent is
+      required by applicable law, the relevant
+      legal requirements must be satisfied.
+    </p>
+
+    <p>
       If you believe that a child's personal
       information has been handled inappropriately,
       please contact us:
@@ -995,6 +1351,10 @@
       </a>
     </p>
   </section>
+
+  <!-- ====================================================== -->
+  <!-- 15. CHANGES TO THIS PRIVACY POLICY                     -->
+  <!-- ====================================================== -->
 
   <section>
     <h2>15. Changes to This Privacy Policy</h2>
@@ -1017,6 +1377,10 @@
       with a revised "Last updated" date.
     </p>
   </section>
+
+  <!-- ====================================================== -->
+  <!-- 16. CONTACT US                                         -->
+  <!-- ====================================================== -->
 
   <section>
     <h2>16. Contact Us</h2>
